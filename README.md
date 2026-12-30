@@ -1,13 +1,11 @@
 ## Hi there 👋
 
-Here are some ideas to get you started:
-
 **Hallo ich bin Nikolaus137**
 - lerne gerade GitHub
 - aus cgn
 
 <!-- 
-
+Here are some ideas to get you started:
 is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 - 🔭 I’m currently working on ...
